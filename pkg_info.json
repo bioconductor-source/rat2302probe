@@ -1,0 +1,8 @@
+{
+  "filename": "rat2302probe_2.18.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "rat2302probe",
+  "source_ver": "src/contrib/rat2302probe_2.18.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/rat2302probe_2.18.0.tar.gz",
+  "version": "2.18.0"
+}
